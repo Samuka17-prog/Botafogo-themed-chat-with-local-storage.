@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Criar Perfil</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="background-video">
+      <video autoplay muted loop>
+        <source src="https://i.imgur.com/wnnFSTh.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <h1 id="title">Criar Novo Perfil</h1>
+    <form id="create-profile-form">
+      <label for="profile-name">Nome:</label>
+      <input
+        type="text"
+        id="profile-name"
+        required
+        placeholder="Digite o nome do perfil"
+      />
+
+      <label for="profile-picture-url"
+        >URL da Imagem de Perfil (opcional):</label
+      >
+      <input
+        type="url"
+        id="profile-picture-url"
+        placeholder="https://exemplo.com/imagem.jpg"
+      />
+
+      <button id="save-profile-btn" type="submit">Salvar Perfil</button>
+    </form>
+
+    <button id="back-to-index">Voltar</button>
+
+    <script src="create-profile.js"></script>
+  </body>
+</html>
